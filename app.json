@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Cidade Alerta",
+    "slug": "cidade-alerta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      ["expo-image-picker", { "photosPermission": "O app acessa suas fotos para anexar evidências da ocorrência.", "cameraPermission": "O app usa a câmera para registrar fotos da ocorrência." }],
+      ["expo-location", { "locationAlwaysAndWhenInUsePermission": "Permitir localização para registrar a ocorrência." }]
+    ]
+  }
+}
